@@ -1,0 +1,9 @@
+drop table address;
+drop table transactions;
+drop table accounts;
+drop table loans;
+drop table credit_lines;
+drop table deposits;
+drop table cards;
+drop table customers;
+drop table address_type;
